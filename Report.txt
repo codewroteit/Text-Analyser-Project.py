@@ -1,0 +1,17 @@
+manually texted data report:-
+
+
+TEXT ANALYSIS REPORT
+Words: 34
+Readability: Complex (academic level)
+Top 10 Words:
+  am: 3
+  thinking: 3
+  think: 2
+  hey: 1
+  there: 1
+  used: 1
+  still: 1
+  dont: 1
+  know: 1
+  what: 1
